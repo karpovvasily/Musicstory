@@ -1,1 +1,2 @@
-# Musicstory
+# Music story
+**Начинаем творить шедевр**
